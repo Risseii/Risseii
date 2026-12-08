@@ -2,12 +2,16 @@
   <picture><img src="banner.svg" width="100%" alt="Vania Carlos. AI, processes and data"></picture>
 </p>
 
-<h2>👩🏻‍💻 About Me</h2>
+<p align="center">
+  <picture><img src="about-me.svg" width="100%" alt="About me"></picture>
+</p>
 
-* 👋 Hi, I'm Vania
-* 📊 I'm interested in Data Analytics, Business Intelligence, and solving problems through digital solutions.
-* 🌱 I'm currently learning and building projects around data, AI, and emerging technologies.
-* 😺 I enjoy listening to music, learning new things, and exploring technology, especially AI tools and creative design.
+<ul>
+  <li>👋 Hi, I'm Vania Carlos</li>
+  <li>📊 I'm interested in AI, process improvement, data analytics, and solving problems through digital solutions.</li>
+  <li>🌱 I'm currently learning and building projects around data, AI, and emerging technologies.</li>
+  <li>😺 I enjoy listening to music, learning new things, and exploring technology, especially AI tools and creative design.</li>
+</ul>
 
 <p align="center">
   <picture><img src="my-tools.svg" width="100%" alt="My tools"></picture>
