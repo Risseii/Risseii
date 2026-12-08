@@ -9,7 +9,7 @@
 <ul>
   <li>👋 Hi, I'm Vania Carlos</li>
   <li>📊 I'm interested in AI, process improvement, data analytics, and solving problems through digital solutions.</li>
-  <li>🌱 I'm currently learning and building projects around data, AI, and emerging technologies.</li>
+  <li>🌱 I'm currently learning and building projects around digital products,data, AI and emerging technologies.</li>
   <li>😺 I enjoy listening to music, learning new things, and exploring technology, especially AI tools and creative design.</li>
 </ul>
 
